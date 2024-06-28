@@ -6,12 +6,20 @@
 
 2. 与 Docker/Podman 相似的容器管理命令
 
-3. 运行无需修改的容器镜像, 可直接从 docker.io 等 registry 拉取运行. 兼容列表见下文
+3. 运行无需修改的容器镜像. 例如可直接从 docker.io 等 registry 拉取运行. 兼容列表见下文
 
 ## 运行要求
 
 - 操作系统: Android 6.0+
 - 处理器: Aarch64(arm64)
+
+## 关于容器镜像
+
+Vnix 目前不提供任何官方镜像, 也不托管/代理/缓存第三方镜像. 用户需自行保证运行环境与 registry 的网络通畅. Vnix 遵循行业标准(docker/podman/skopeo/crane/k8s等), 将镜像名缩写根据[行业惯例](https://github.com/containers/shortnames)替换为与特定 registry 相关的镜像名, 也会在用户没有指定 registry 时默认将 registry 认定为 docker.io. Vnix 与 docker.io 没有任何关系.
+
+## 隐私声明
+
+Vnix 不收集隐私, 也没有自主的联网行为. 用户拉取镜像时与 registry 产生的信息交换, 属于自愿向所请求的 registry 提供必要信息, 其中包括联网信息, 密码凭证等, 这取决于 registry 的要求.
 
 ## 快速体验
 
